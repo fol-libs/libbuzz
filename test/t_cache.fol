@@ -1,4 +1,4 @@
-// Pure-FOL unit tests for buzz::cache (GlyphCache LRU + AtlasPacker shelf packing & eviction).
+// Pure-FOL unit tests for libbuzz::cache (GlyphCache LRU + AtlasPacker shelf packing & eviction).
 
 fun[] make_img(kind: int, w: int, h: int, fill: u8): cache::RasterImage = {
     var[mut] bpp: int = 1;

@@ -1,4 +1,4 @@
-// Pure-FOL unit tests for buzz::sprites (Braille, Box drawing, Blocks, Powerline, Progress, Ext).
+// Pure-FOL unit tests for libbuzz::sprites (Braille, Box drawing, Blocks, Powerline, Progress, Ext).
 
 fun[] u8i(b: u8): int = {
     return .widen(b);

@@ -1,4 +1,4 @@
-// Top-level buzz library facade.
+// Top-level libbuzz library facade.
 
 use unicode: loc = {"unicode"};
 use spec: loc = {"spec"};

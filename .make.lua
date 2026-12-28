@@ -1,8 +1,8 @@
--- buzz build recipes for oslo make.
+-- libbuzz build recipes for oslo make.
 
 local make = oslo.make
 
-local NAME = "buzz"
+local NAME = "libbuzz"
 local VERSION = (function()
   local tag = oslo.run{ "git", "describe", "--tags", "--abbrev=0", capture = true }
   if tag.ok then
@@ -127,7 +127,7 @@ end
 
 make.recipe{
   name = "configs",
-  desc = "install config/ into $XDG_CONFIG_HOME/buzz",
+  desc = "install config/ into $XDG_CONFIG_HOME/libbuzz",
   params = { { "--dest", desc = "somewhere other than the config directory" } },
   run = function(a)
     local top = project_root()

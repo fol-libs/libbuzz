@@ -1,4 +1,4 @@
-// Pure-FOL unit tests for buzz::spec (FontSpec, symbol_map, narrow_symbols, features, axes).
+// Pure-FOL unit tests for libbuzz::spec (FontSpec, symbol_map, narrow_symbols, features, axes).
 
 pro[] run_spec(): int = {
     var[mut] bad: int = 0;

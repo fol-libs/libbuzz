@@ -1,5 +1,5 @@
 {
-  description = "buzz FOL development shell";
+  description = "libbuzz FOL development shell";
 
   nixConfig = {
     extra-substituters = [ "https://cache.bresilla.com/bresilla" ];

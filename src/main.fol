@@ -1,4 +1,4 @@
-// buzz CLI entry point.
+// libbuzz CLI entry point.
 
 pro[] main(): int = {
     return cli::run();

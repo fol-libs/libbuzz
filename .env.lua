@@ -1,4 +1,4 @@
--- buzz's directory environment.
+-- libbuzz's directory environment.
 
 oslo.direnv.nix_develop()
 

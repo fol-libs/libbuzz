@@ -1,4 +1,4 @@
-// Pure-FOL unit tests for buzz::metrics and FaceCalibration.
+// Pure-FOL unit tests for libbuzz::metrics and FaceCalibration.
 
 pro[] run_metrics(): int = {
     var[mut] bad: int = 0;

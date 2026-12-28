@@ -164,7 +164,7 @@ pro[] test_grid_fast_path_and_cache(c[mut, bor]: vec[int]): non = {
 
     var row1: grid::GridRowOut = grid::shape_text_row(
         [mut, bor]sys, [mut, bor]sh, [mut, bor]gcache, [bor]rcfg,
-        "Hello world 12345 from buzz terminal grid", 0, true,
+        "Hello world 12345 from libbuzz terminal grid", 0, true,
     );
     expect_ok(c, row1.hb_calls == 0, "plain ASCII row makes 0 HarfBuzz calls");
     expect_ok(c, row1.fast_path_cells > 20, "plain ASCII row uses fast path");
@@ -172,7 +172,7 @@ pro[] test_grid_fast_path_and_cache(c[mut, bor]: vec[int]): non = {
 
     var row2: grid::GridRowOut = grid::shape_text_row(
         [mut, bor]sys, [mut, bor]sh, [mut, bor]gcache, [bor]rcfg,
-        "Hello world 12345 from buzz terminal grid", 0, true,
+        "Hello world 12345 from libbuzz terminal grid", 0, true,
     );
     expect_ok(c, row2.cache_misses == 0 and row2.cache_hits == .len(row2.slots), "warm row hits cache 100%");
 
@@ -264,7 +264,7 @@ pro[exp] cmd_selftest(): int = {
     test_native_layout_and_png([mut, bor]counts);
 
     println(
-        "buzz native tests: "
+        "libbuzz native tests: "
         + .int_to_str(counts[0])
         + " passed, "
         + .int_to_str(counts[1])

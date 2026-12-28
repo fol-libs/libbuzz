@@ -1,4 +1,4 @@
-# buzz
+# libbuzz
 
 High-precision text, shaping, fallback, and font engine written in FOL.
 
@@ -20,17 +20,17 @@ High-precision text, shaping, fallback, and font engine written in FOL.
 oslo make verify        # fmt-check + typecheck + 76 unit tests + 59 native tests
 oslo make test          # pure-FOL headless unit suite (zero C dependencies)
 oslo make test-native   # live FreeType2/HarfBuzz/Fontconfig integration suite
-oslo make build         # build release binary to .fol/install/bin/buzz
+oslo make build         # build release binary to .fol/install/bin/libbuzz
 oslo make fmt           # format all .fol sources
 ```
 
 ## CLI Usage
 
 ```sh
-buzz list
-buzz metrics --font Goku --size 13
-buzz resolve --font Goku --size 13 "a❄─مرحبا"
-buzz shape   --font "DejaVu Sans Mono" --size 13 --features +liga,-calt "fn -> a !== b"
-buzz render  --font Goku --size 13 --png out.png "a❄"
-buzz selftest
+libbuzz list
+libbuzz metrics --font Goku --size 13
+libbuzz resolve --font Goku --size 13 "a❄─مرحبا"
+libbuzz shape   --font "DejaVu Sans Mono" --size 13 --features +liga,-calt "fn -> a !== b"
+libbuzz render  --font Goku --size 13 --png out.png "a❄"
+libbuzz selftest
 ```

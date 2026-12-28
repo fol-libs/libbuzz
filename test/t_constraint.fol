@@ -1,4 +1,4 @@
-// Pure-FOL unit tests for buzz::constraint rules and placement solver.
+// Pure-FOL unit tests for libbuzz::constraint rules and placement solver.
 
 pro[] run_constraint(): int = {
     var[mut] bad: int = 0;

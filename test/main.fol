@@ -1,4 +1,4 @@
-// Headless pure-FOL unit test runner for buzz (runs with zero C dependencies).
+// Headless pure-FOL unit test runner for libbuzz (runs with zero C dependencies).
 
 use std: pkg = {"std"};
 use unicode: loc = {"../src/unicode"};

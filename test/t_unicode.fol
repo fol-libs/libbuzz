@@ -1,4 +1,4 @@
-// Pure-FOL unit tests for buzz::unicode (UTF-8, widths, graphemes, scripts, categories, BiDi, linebreaks).
+// Pure-FOL unit tests for libbuzz::unicode (UTF-8, widths, graphemes, scripts, categories, BiDi, linebreaks).
 
 pro[] run_unicode(): int = {
     var[mut] bad: int = 0;

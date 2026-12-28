@@ -1,7 +1,7 @@
 *.exe
 *.test
 *.out
-/buzz
+/libbuzz
 /coverage.out
 /.fol
 /bin
