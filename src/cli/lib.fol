@@ -82,7 +82,7 @@ pro[exp] run(): int = {
         return 0;
     };
     if (cmd == "--version" or cmd == "-V") {
-        println("libbuzz 0.1.0");
+        println("libbuzz 0.2.0");
         return 0;
     };
 

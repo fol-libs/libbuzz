@@ -36,7 +36,7 @@ Parsed in `src/cli/lib.fol` into `cli::CliOpts`:
 | `--ltr` | — | `false` | Force LTR direction during BiDi/shaping in `shape` |
 | `--png <path>` | — | `""` | Write rendered specimen as an uncompressed RGBA PNG in `render` |
 | `--help` / `help` | `-h` | — | Print usage help and exit `0` |
-| `--version` | `-V` | — | Print `libbuzz 0.1.0` and exit `0` |
+| `--version` | `-V` | — | Print `libbuzz 0.2.0` and exit `0` |
 
 Any non-flag positional arguments are concatenated with spaces into `opts.text`.
 
