@@ -166,10 +166,5 @@ pro[exp] encode_rgba(w: int, h: int, rgba[bor]: vec[u8]): vec[u8] = {
 pro[exp] write_png_file(path: str, w: int, h: int, rgba[bor]: vec[u8]): bol = {
     var png_bytes: vec[u8] = encode_rgba(w, h, rgba);
     if (.len(png_bytes) == 0) { return false; };
-    var fd: int = std::fs::open_write(path);
-    if (fd < 0) { return false; };
-    var expected: int = .len(png_bytes);
-    var written: int = std::fs::write_chunk(fd, png_bytes);
-    var _c: int = std::fs::close(fd);
-    return written == expected;
+    return not check(std::fs::write_bytes(path, [bor]png_bytes));
 };
