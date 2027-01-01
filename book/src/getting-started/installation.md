@@ -26,7 +26,7 @@ nix develop
 
 ## Build Graph (`build.fol`)
 
-`build.fol` defines three targets under `fol_model = "memo"` with package metadata `{ name = "libbuzz", version = "0.2.0" }` and standard library dependency `std`:
+`build.fol` defines three targets under `fol_model = "memo"` with package metadata `{ name = "libbuzz", version = "0.2.1" }` and standard library dependency `std`:
 
 1. **Static library `libbuzz-lib`** (`root = "src/lib.fol"`), exported via `build.export_artifact({ name = "libbuzz", artifact = lib })`.
 2. **CLI executable `libbuzz`** (`root = "src/main.fol"`), installed and runnable via `graph.install(app)` and `graph.add_run(app)`.
@@ -78,7 +78,7 @@ Any consumer target that invokes the native `fontdb`, `shape`, `raster`, or `gri
 | `oslo make compile` | `c` | Clean, then build |
 | `oslo make install` | — | Build and install binary to `$PREFIX/bin/libbuzz` (default `$HOME/.local/bin`) |
 | `oslo make uninstall` | — | Remove `$PREFIX/bin/libbuzz` |
-| `oslo make version` | — | Print resolved checkout version (`libbuzz v0.2.0`) |
+| `oslo make version` | — | Print resolved checkout version (`libbuzz v0.2.1`) |
 | `oslo make changelog` | — | Regenerate `CHANGELOG.md` via `git-cliff` |
 | `oslo make release --type <kind>` | — | Cut a release (`patch`, `minor`, `major`, or `M.m.p`) via `git-rel` |
 | `oslo make configs [--dest <dir>]` | — | Sync `config/` (if present) into `$XDG_CONFIG_HOME/libbuzz` |

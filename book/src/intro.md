@@ -1,6 +1,6 @@
 # Introduction
 
-`libbuzz` (`v0.2.0`) is a high-precision text, shaping, font fallback, rasterization, and terminal typography engine written in **FOL**. It pairs real upstream **FreeType2**, **HarfBuzz**, and **Fontconfig** (bound directly through FOL `pkg_config` C imports with zero C wrapper shims) with a cleanly layered pure-FOL typography core.
+`libbuzz` (`v0.2.1`) is a high-precision text, shaping, font fallback, rasterization, and terminal typography engine written in **FOL**. It pairs real upstream **FreeType2**, **HarfBuzz**, and **Fontconfig** (bound directly through FOL `pkg_config` C imports with zero C wrapper shims) with a cleanly layered pure-FOL typography core.
 
 ## Dual Mission: Terminal Grid & Rich Text
 
