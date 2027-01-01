@@ -1,13 +1,13 @@
 # Complete API Index
 
-Every exported constant (`con[exp]`), record type (`typ[exp]`), pure function (`fun[exp]`), and procedure (`pro[exp]`) in `libbuzz v0.2.1`, grouped by module.
+Every exported constant (`con[exp]`), record type (`typ[exp]`), pure function (`fun[exp]`), and procedure (`pro[exp]`) in `libbuzz v0.2.2`, grouped by module.
 
 ---
 
 ## Top-Level (`src/lib.fol`)
 
 - **Re-imported modules**: `unicode`, `spec`, `metrics`, `constraint`, `sprites`, `cache`, `layout`, `fontdb`, `shape`, `raster`, `grid`, `cli`
-- **Constants**: `VERSION: str = "0.2.1"`
+- **Constants**: `VERSION: str = "0.2.2"`
 - **Procedures**:
   - `layout_text_buffer(sys[mut, bor]: fontdb::FontSystem, sh[mut, bor]: shape::Shaper, buf[bor]: layout::TextBuffer): vec[layout::LayoutLine]`
 
