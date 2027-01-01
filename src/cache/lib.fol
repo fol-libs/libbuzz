@@ -50,11 +50,11 @@ typ[exp] GlyphCache: rec = {
 
 fun[exp] key_eq(a[bor]: GlyphKey, b[bor]: GlyphKey): bol = {
     return a.face_id == b.face_id
-    and a.glyph_id == b.glyph_id
-    and a.style == b.style
-    and a.px_size == b.px_size
-    and a.width_cells == b.width_cells
-    and a.subpixel_x == b.subpixel_x;
+        and a.glyph_id == b.glyph_id
+        and a.style == b.style
+        and a.px_size == b.px_size
+        and a.width_cells == b.width_cells
+        and a.subpixel_x == b.subpixel_x;
 };
 
 fun[exp] key_hash(k[bor]: GlyphKey): int = {

@@ -77,16 +77,16 @@ pro[exp] cmd_resolve(opts[bor]: CliOpts): int = {
         } else if (res.found and res.face_id >= 0 and res.face_id < .len(sys.table.metas)) {
             var fid: int = res.face_id;
             face_desc = sys.table.metas[fid].family
-            + " ["
-            + sys.table.metas[fid].style_name
-            + "] gid="
-            + .int_to_str(res.glyph_id)
-            + " cal_px="
-            + .int_to_str(sys.table.metas[fid].calib.calibrated_px)
-            + " scale="
-            + fmt_flt(sys.table.metas[fid].calib.scale_ratio, 3)
-            + " bshift="
-            + .int_to_str(sys.table.metas[fid].calib.baseline_shift);
+                + " ["
+                + sys.table.metas[fid].style_name
+                + "] gid="
+                + .int_to_str(res.glyph_id)
+                + " cal_px="
+                + .int_to_str(sys.table.metas[fid].calib.calibrated_px)
+                + " scale="
+                + fmt_flt(sys.table.metas[fid].calib.scale_ratio, 3)
+                + " bshift="
+                + .int_to_str(sys.table.metas[fid].calib.baseline_shift);
         };
         println(
             fmt_cp(cp)

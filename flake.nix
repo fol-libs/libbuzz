@@ -23,35 +23,53 @@
           inherit system;
         };
 
-        nativeLibs = with pkgs; [
-          freetype
-          harfbuzz
-          fontconfig.lib
+        ps = pkgs.pkgsStatic;
+
+        staticLibDeps = [
+          ps.freetype
+          ps.harfbuzz
+          ps.fontconfig.lib
+          ps.zlib
+          ps.bzip2
+          ps.libpng
+          ps.brotli.lib
+          ps.expat
+          ps.glib
+          ps.pcre2
+          ps.graphite2
+        ];
+
+        staticPkgConfigs = [
+          ps.freetype.dev
+          ps.harfbuzz.dev
+          ps.fontconfig.dev
+          ps.zlib.dev
+          ps.bzip2.dev
+          ps.libpng.dev
+          ps.brotli.dev
+          ps.expat.dev
+          ps.glib.dev
+          ps.pcre2.dev
         ];
       in
       {
         devShells.default = pkgs.mkShell {
+          hardeningDisable = [ "fortify" "fortify3" ];
           packages = [
             fol.packages.${system}.default
             pkgs.git-cliff
             pkgs.clang
             pkgs.mold
             pkgs.pkg-config
-            pkgs.freetype.dev
-            pkgs.harfbuzz.dev
-            pkgs.fontconfig.dev
             pkgs.fontconfig.bin
-          ] ++ nativeLibs;
+            ps.stdenv.cc
+          ] ++ staticLibDeps ++ staticPkgConfigs;
 
-          MUSL_CC = pkgs.pkgsMusl.stdenv.cc;
-          MUSL_CLANG = pkgs.musl.dev;
+          CC_x86_64_unknown_linux_musl = "${ps.stdenv.cc}/bin/x86_64-unknown-linux-musl-gcc -static";
+          CC_x86_64_unknown_linux_gnu = "${ps.stdenv.cc}/bin/x86_64-unknown-linux-musl-gcc -static";
 
-          PKG_CONFIG_PATH = pkgs.lib.makeSearchPath "lib/pkgconfig" [
-            pkgs.freetype.dev
-            pkgs.harfbuzz.dev
-            pkgs.fontconfig.dev
-          ];
-          LD_LIBRARY_PATH = pkgs.lib.makeLibraryPath nativeLibs;
+          PKG_CONFIG_PATH = pkgs.lib.makeSearchPath "lib/pkgconfig" staticPkgConfigs;
+          LIBRARY_PATH = pkgs.lib.makeLibraryPath staticLibDeps;
         };
       }
     );
